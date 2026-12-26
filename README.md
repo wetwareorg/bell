@@ -1,6 +1,6 @@
-> **DEPRECATED & ARCHIVED.** This repository is deprecated as part of the wetware stack convergence onto the 7-repo **Reactor Networking Protocol** (`P == NP`, HOTL): [`catalog`](https://github.com/wetwareorg/catalog) · [`web`](https://github.com/wetwareorg/web) · [`helix`](https://github.com/wetwareorg/helix) · [`janeway`](https://github.com/wetwareorg/janeway) · [`popper`](https://github.com/wetwareorg/popper) · [`procedure`](https://github.com/wetwareorg/procedure) · [`research`](https://github.com/wetwareorg/research).
+> **Resurrected legacy engine.** Unarchived 2026-12-26 for integration into the wetware Discord fleet, [`wetwarehq/disco-`](https://github.com/wetwarehq/disco-) ([WET-198](https://linear.app/wetwarehq/issue/WET-198/osdisco)).
 >
-> Superseded by [`wetwareorg/popper`](https://github.com/wetwareorg/popper) and [`wetwareorg/helix`](https://github.com/wetwareorg/helix) (`msg/1`).
+> Previously: Superseded by [`wetwareorg/popper`](https://github.com/wetwareorg/popper) and [`wetwareorg/helix`](https://github.com/wetwareorg/helix) (`msg/1`).
 
 # bell
 
